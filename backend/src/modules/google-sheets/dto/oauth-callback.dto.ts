@@ -5,7 +5,8 @@ export class OAuthCallbackDto {
   code: string;
 
   @IsString()
-  sheetId: string;
+  @IsOptional()
+  sheetId?: string;
 
   @IsString()
   @IsOptional()
