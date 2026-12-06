@@ -1,7 +1,7 @@
 {
   "name": "lumio-desktop",
   "version": "1.0.0",
-  "description": "Lumio Desktop \u2014 native desktop client",
+  "description": "Lumio Desktop — native desktop client",
   "main": "dist/main.js",
   "productName": "Lumio",
   "scripts": {
